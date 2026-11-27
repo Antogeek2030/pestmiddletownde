@@ -1,0 +1,28 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+const title = 'About Us | Pest Control Middletown DE';
+const description = 'Learn about our local Middletown pest control team. We focus on thorough inspection, targeted treatment, and clear communication.';
+const phone = '(302) 555-0174';
+const phoneLink = 'tel:+13025550174';
+---
+<BaseLayout title={title} description={description}>
+  <section class="page-hero"><div class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> / <span>About</span></nav>
+    <h1>About Pest Control Middletown DE</h1>
+    <p>Local pest control built on careful inspection and practical results.</p>
+  </div></section>
+  <section class="section"><div class="container" style="max-width:800px;">
+    <p>Pest Control Middletown DE helps homeowners manage ants, rodents, termites, mosquitoes, and other common pests throughout Middletown, Odessa, Townsend, and surrounding Delaware communities.</p>
+    <p>Our approach is straightforward: inspect carefully, identify the pest and contributing conditions, treat with appropriate methods, and share prevention steps that help keep problems from returning. Whether you need a one-time treatment or a seasonal plan, we aim to make the process clear and respectful of your home.</p>
+    <h2>What Guides Our Work</h2>
+    <ul>
+      <li><strong>Inspection first</strong> — Know what you are dealing with before treating.</li>
+      <li><strong>Targeted methods</strong> — Match the product and approach to the pest.</li>
+      <li><strong>Clear communication</strong> — You understand the findings and the plan.</li>
+      <li><strong>Local focus</strong> — We serve Middletown and nearby Delaware communities.</li>
+    </ul>
+    <h2>Service Area</h2>
+    <p>We serve Middletown, Odessa, Townsend, Smyrna, Dover, Bear, Glasgow, Newark, and nearby communities. If you are unsure whether we cover your address, <a href="/contact/">contact us</a>.</p>
+    <p><a href={phoneLink} class="btn btn-primary">Call {phone}</a> <a href="/contact/" class="btn btn-outline" style="margin-left:0.75rem;">Send a Message</a></p>
+  </div></section>
+</BaseLayout>

@@ -1,0 +1,72 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { services } from '../data/services';
+const title = 'Pest Control Middletown DE | Ants, Rodents, Termites & More';
+const description = 'Professional pest control in Middletown, DE. Ants, roaches, rodents, termites, mosquitoes, and more. Call for reliable local service.';
+const featured = services.slice(0, 6);
+const phone = '(302) 555-0174';
+const phoneLink = 'tel:+13025550174';
+---
+<BaseLayout title={title} description={description}>
+  <section class="hero">
+    <div class="container">
+      <h1>Pest Control in Middletown, DE</h1>
+      <p>Dependable treatment for ants, rodents, termites, mosquitoes, and other common pests. Serving Middletown, Odessa, Townsend, and nearby Delaware communities.</p>
+      <div class="hero-actions">
+        <a href={phoneLink} class="btn btn-primary">Call {phone}</a>
+        <a href="/contact/" class="btn btn-outline">Request Service</a>
+      </div>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">Pest Control Services</h2>
+      <p class="section-subtitle">Targeted treatments and prevention for homes across the Middletown area.</p>
+      <div class="card-grid">
+        {featured.map((s) => (
+          <article class="card">
+            <h3><a href={`/services/${s.slug}/`}>{s.title}</a></h3>
+            <p>{s.shortDesc}</p>
+            <a href={`/services/${s.slug}/`} class="btn btn-outline" style="padding:0.5rem 1rem;font-size:0.9rem;">Learn more</a>
+          </article>
+        ))}
+      </div>
+      <p class="text-center" style="margin-top:2rem;"><a href="/services/" class="btn btn-primary">View All Services</a></p>
+    </div>
+  </section>
+  <section class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Why Homeowners Call Us</h2>
+      <p class="section-subtitle">Straightforward pest control focused on results and clear communication.</p>
+      <div class="trust-grid">
+        <div class="trust-item"><div class="icon" aria-hidden="true">🔍</div><h3>Thorough Inspection</h3><p>We identify the pests and conditions before recommending treatment.</p></div>
+        <div class="trust-item"><div class="icon" aria-hidden="true">🏠</div><h3>Local Service</h3><p>Serving Middletown, Odessa, Townsend, and nearby Delaware communities.</p></div>
+        <div class="trust-item"><div class="icon" aria-hidden="true">🛡️</div><h3>Targeted Treatment</h3><p>Products and methods matched to the pest and the property.</p></div>
+        <div class="trust-item"><div class="icon" aria-hidden="true">📋</div><h3>Clear Guidance</h3><p>Practical prevention tips so problems are less likely to return.</p></div>
+      </div>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">What Customers Say</h2>
+      <p class="section-subtitle">Feedback from homeowners we have served in the Middletown area.</p>
+      <div class="review-grid">
+        <div class="review-card"><div class="stars" aria-label="5 stars">★★★★★</div><blockquote>“Had a persistent ant problem in the kitchen. Treatment worked and they explained how to keep them from coming back.”</blockquote><cite>— Homeowner in Middletown</cite></div>
+        <div class="review-card"><div class="stars" aria-label="5 stars">★★★★★</div><blockquote>“Professional mouse control and good advice on sealing entry points. Activity stopped after the follow-up.”</blockquote><cite>— Resident in Odessa</cite></div>
+        <div class="review-card"><div class="stars" aria-label="5 stars">★★★★★</div><blockquote>“Seasonal mosquito treatments made our backyard usable again in the evenings. Reliable and on time.”</blockquote><cite>— Customer in Townsend</cite></div>
+      </div>
+    </div>
+  </section>
+  <section class="section section-alt">
+    <div class="container">
+      <div class="cta-banner">
+        <h2>Dealing with Pests?</h2>
+        <p>Call for an inspection or send a message describing what you are seeing. We will help you take the next step.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:1rem;justify-content:center;">
+          <a href={phoneLink} class="btn btn-primary" style="background:white;color:var(--color-secondary);">Call {phone}</a>
+          <a href="/contact/" class="btn btn-outline" style="border-color:white;color:white;">Contact Form</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
